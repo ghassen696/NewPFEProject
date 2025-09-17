@@ -1,0 +1,1 @@
+import { ElasticsearchResponse, ProcessedEmployeeData, EventTypeCounts, HourlyKeystrokes} from '../types/kpi'
